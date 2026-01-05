@@ -15,10 +15,3 @@ out/
 
 # JDT-specific (Eclipse Java Development Tools)     
 # .classpath
-
-# Include directories for initial commit
-src/main/resources/*
-!src/main/resources/.gitkeep
-
-src/test/java/*
-!src/test/java/.gitkeep
