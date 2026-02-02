@@ -1,0 +1,11 @@
+@startuml partner2
+
+skinparam dpi 400
+
+object "~#p1:Partner" as p1
+object "~#p2:Partner" as p2
+
+p1 --> p2 : partner
+p2 --> p1 : partner
+
+@enduml

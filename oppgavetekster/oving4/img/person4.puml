@@ -1,0 +1,16 @@
+@startuml person4
+
+skinparam dpi 400
+
+object "~#hallvard:Person" as hallvard
+object "~#marit:Person" as marit
+object "~#jens:Person" as jens
+object "~#torkel:Person" as torkel
+object "~#jorunn:Person" as jorunn
+
+jorunn --> jens : children
+jens -u-> jorunn : mother
+jens --> torkel : father
+torkel --> jens : children
+
+@enduml

@@ -1,0 +1,20 @@
+@startuml twitter1
+
+skinparam dpi 400
+
+object "~#a:Tweet" as a {
+    text = "Kvitre-kvitre"
+}
+
+object "~#b:Tweet" as b {
+    text = "Kvitre-kvitre"
+}
+
+object "~#c:Tweet" as c {
+    text = "Kvitre-kvitre"
+}
+
+b --> a : originalTweet
+c --> a : originalTweet
+
+@enduml

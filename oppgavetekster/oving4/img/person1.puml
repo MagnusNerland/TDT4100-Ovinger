@@ -1,0 +1,9 @@
+@startuml person1
+
+skinparam dpi 400
+
+object "~#hallvard:Person" as hallvard
+object "~#marit:Person" as marit
+object "~#jens:Person" as jens
+
+@enduml
