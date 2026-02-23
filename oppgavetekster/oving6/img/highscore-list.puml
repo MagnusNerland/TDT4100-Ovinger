@@ -1,0 +1,23 @@
+@startuml highscore-list
+
+skinparam dpi 400
+
+class HighscoreList {
+    - int maxSize
+    - List<Integer> results
+
+    + HighscoreList(int)
+    + int size()
+    + int getElement(int)
+    + void addResult(int)
+    + void addHighscoreListListener(HighscoreListListener)
+    + void removeHighscoreListListener(HighscoreListListener)
+}
+
+interface HighscoreListListener {
+    void listChanged(HighscoreList, int)
+}
+
+HighscoreList -u-> "highscoreListListeners: *" HighscoreListListener
+
+@enduml
