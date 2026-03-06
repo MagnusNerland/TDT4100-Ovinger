@@ -1,0 +1,44 @@
+@startuml train_del3
+
+skinparam dpi 400
+
+class TrainCar {
+    - int deadWeight
+
+    + int getTotalWeight()
+    + void setDeadWeight(int)
+    + int getDeadWeight()
+    + String toString()
+}
+
+class CargoCar {
+    - int cargoWeight
+
+    + CargoCar(int, int)
+    + void setCargoWeight(int)
+    + int getCargoWeight()
+    + String toString()
+}
+
+class PassengerCar {
+    - int passengerCount
+
+    + PassengerCar(int, int)
+    + void setPassengerCount(int)
+    + int getPassengerCount()
+}
+
+class Train {
+    + void addTrainCar(TrainCar)
+    + boolean contains(TrainCar)
+    + int getTotalWeight()
+    + int getPassengerCount()
+    + int getCargoWeight()
+    + String toString()
+}
+
+CargoCar --u|> TrainCar
+PassengerCar --u|> TrainCar
+Train --> "trainCars: *" TrainCar
+
+@enduml

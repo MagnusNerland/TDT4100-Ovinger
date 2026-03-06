@@ -1,0 +1,26 @@
+@startuml observablelist_del1
+
+skinparam dpi 400
+
+class ObservableList
+
+class ObservableHighscoreList {
+    - int maxSize
+    - List<Integer> results
+
+    + ObservableHighscoreList(int)
+    + int size()
+    + int getElement(int)
+    + void addResult(int)
+    + void addObservableListListener(ObservableListListener)
+    + void removeObservableListListener(ObservableListListener)
+}
+
+interface ObservableListListener {
+    void listChanged(ObservableList)
+}
+
+ObservableHighscoreList --u|> ObservableList
+ObservableHighscoreList --> "observableListListeners: *" ObservableListListener
+
+@enduml
