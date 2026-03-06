@@ -1,0 +1,33 @@
+@startuml train_del2
+
+skinparam dpi 400
+
+class TrainCar {
+    - int deadWeight
+
+    + int getTotalWeight()
+    + void setDeadWeight(int)
+    + int getDeadWeight()
+    + String toString()
+}
+
+class CargoCar {
+    - int cargoWeight
+
+    + CargoCar(int, int)
+    + void setCargoWeight(int)
+    + int getCargoWeight()
+}
+
+class PassengerCar {
+    - int passengerCount
+
+    + PassengerCar(int, int)
+    + void setPassengerCount(int)
+    + int getPassengerCount()
+}
+
+CargoCar --u|> TrainCar
+PassengerCar --u|> TrainCar
+
+@enduml

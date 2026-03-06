@@ -1,0 +1,14 @@
+@startuml train_del1
+
+skinparam dpi 400
+
+class TrainCar {
+    - int deadWeight
+
+    + int getTotalWeight()
+    + void setDeadWeight(int)
+    + int getDeadWeight()
+    + String toString()
+}
+
+@enduml
