@@ -7,7 +7,7 @@ package oving7.train;
  * @see TrainCar
  * @see PassengerCar
  */
-public class CargoCarDocs extends TrainCarDocs {
+public class CargoCar extends TrainCar {
 
     // TODO: Add fields here
 
@@ -20,7 +20,7 @@ public class CargoCarDocs extends TrainCarDocs {
      * 
      * @see CargoCarTest#testWeight()
      */
-    public CargoCarDocs(int deadWeight, int cargoWeight) {
+    public CargoCar(int deadWeight, int cargoWeight) {
         // TODO: Implement this constructor
         super(deadWeight);
     }

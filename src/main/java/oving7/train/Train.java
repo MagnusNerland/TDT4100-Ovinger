@@ -7,7 +7,7 @@ package oving7.train;
  * @see CargoCar
  * @see PassengerCar
  */
-public class TrainDocs {
+public class Train {
 
     // TODO: Add fields here
 
