@@ -31,7 +31,7 @@ public class ForeldreSparTest {
 
 		assertEquals(9000, foreldreSpar.getBalance(), epsilon, "The account balance is incorrect");
 
-		assertThrows(IllegalArgumentException.class, () -> {
+		assertThrows(IllegalStateException.class, () -> {
 			foreldreSpar.withdraw(10_000);
 		}, "Should not be able to withdraw more money than is in the account");
 
