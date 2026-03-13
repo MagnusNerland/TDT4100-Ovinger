@@ -57,9 +57,9 @@ public class SavingsAccountTest {
 
 		savingsAccount.deposit(10.0);
 
-		assertThrows(IllegalArgumentException.class, () -> {
+		assertThrows(IllegalStateException.class, () -> {
 			savingsAccount.withdraw(40.0);
-		}, "Withdrawal of more than the balance should have triggered an IllegalArgumentException");
+		}, "Withdrawal of more than the balance should have triggered an IllegalStateException");
 
 		assertEquals(30.0, savingsAccount.getBalance(), epsilon,
 				"The account balance was incorrect");
